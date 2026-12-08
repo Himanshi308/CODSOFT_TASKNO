@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: white;
+    color: #333;
+    font-size: 14px;
+}
+
+header {
+    background: white;
+    padding: 18px 8%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    color: #333;
+}
+
+.logo span {
+    color: #8b5cf6;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #444;
+    font-size: 13px;
+}
+
+nav ul li a:hover {
+    color: #8b5cf6;
+}
+
+.nav-btn {
+    background: #8b5cf6;
+    color: white;
+    padding: 9px 18px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.hero {
+    min-height: 75vh;
+    padding: 65px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    background: linear-gradient(120deg, #f3e8ff, #eff6ff);
+}
+
+.hero-content {
+    max-width: 520px;
+}
+
+.hero-content h3 {
+    color: #8b5cf6;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: 38px;
+    line-height: 1.4;
+    color: #292044;
+}
+
+.hero-content h1 span {
+    color: #8b5cf6;
+}
+
+.hero-content p {
+    color: #666;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: #8b5cf6;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin: 5px 5px 0 0;
+}
+
+.btn:hover,
+.nav-btn:hover {
+    background: #6d28d9;
+}
+
+.second-btn {
+    background: white;
+    color: #8b5cf6;
+    border: 1px solid #8b5cf6;
+}
+
+section {
+    padding: 60px 8%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 26px;
+    color: #292044;
+    margin-bottom: 35px;
+}
+
+.heading span {
+    color: #8b5cf6;
+}
+
+#about {
+    background: white;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    background: #f5f3ff;
+    padding: 30px;
+    border-radius: 10px;
+    line-height: 1.9;
+    color: #555;
+}
+
+#services {
+    background: #f8f7ff;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.service-box {
+    width: 280px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    border: 1px solid #eee;
+}
+
+.service-box img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.service-box h3 {
+    color: #8b5cf6;
+    font-size: 17px;
+    margin: 15px 0 8px;
+}
+
+.service-box p {
+    color: #666;
+    font-size: 13px;
+    padding: 0 15px;
+    line-height: 1.7;
+}
+
+.features-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.feature-box {
+    background: #f3e8ff;
+    width: 250px;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.feature-box h3 {
+    color: #7c3aed;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.feature-box p {
+    color: #666;
+    line-height: 1.7;
+}
+
+#contact {
+    background: #f5f3ff;
+    text-align: center;
+}
+
+#contact p {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #292044;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    .hero-image img {
+        max-width: 350px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+}
